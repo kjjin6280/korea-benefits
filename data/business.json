@@ -1,16 +1,16 @@
 [
   {
-    "id": "PBLN_000000000126517",
-    "name": "[경남] 김해시 2026년 하반기 소상공인 육성자금 지원계획 공고",
-    "desc": "소상공인 대출자금 이자지원으로 소상공인의 안정적인 경영환경 조성 및 민생경제 활성화 도모를 위한 2026년 하반기 김해시 소상공인 육성자금 지원계획을 다음과 같이 공고합니다.☞&nbsp;김해시에 사업장을 두고 사업자등록을 한 소상공인- 광업ㆍ제조업ㆍ건설업ㆍ운수업 : 상시종업원 10인 미만 업체- 그 외의 업종&nbsp; : 상시종업원 5인 미만 업체☞&nb",
-    "org": "경상남도",
+    "id": "PBLN_000000000128377",
+    "name": "[부산] 소상공인 에너지바우처 지급 신청기간 연장 공고",
+    "desc": "부산시 소재 소상공인의 공공요금 및 유류비 등 고정비 부담 완화를 위한 「부산시 소상공인 에너지바우처 지급사업」 신청기간 연장을 다음과 같이 공고합니다.☞ ‘25년 또는 ’26년 연 매출액 0원 초과 3억원 이하인 소상공인- 개업연월일이 2026년 8월 31일 이전(당일 포함)인 사업자&nbsp;※사업자등록증상 개업연월일 기준- 신청 당시 휴ㆍ폐업 상태가 ",
+    "org": "부산광역시",
     "target": "소상공인",
-    "how": "※ 대출방식별 지원절차 및 신청방법 상이 공고문 3, 4p 참조",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126517",
-    "region": "경남",
-    "deadline": "예산소진시",
-    "trend_score": 72.0,
-    "collected_date": "2026-11-05"
+    "how": "온라인 접수 (동백전 앱)\r\n※ 에너지바우처 전담 오프라인 민원센터 : 시청 1층(12.31.까지 운영)\r\n※ 자세한 신청방법 공고문 참조",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128377",
+    "region": "부산",
+    "deadline": "2026-12-31",
+    "trend_score": 76.04,
+    "collected_date": "2026-12-14"
   },
   {
     "id": "PBLN_000000000128098",
@@ -22,7 +22,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128098",
     "region": "전국",
     "deadline": "예산소진시",
-    "trend_score": 71.22,
+    "trend_score": 73.44,
     "collected_date": "2026-11-25"
   },
   {
@@ -35,21 +35,21 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120023",
     "region": "경남",
     "deadline": "예산소진시",
-    "trend_score": 71.22,
+    "trend_score": 73.44,
     "collected_date": "2026-11-05"
   },
   {
-    "id": "PBLN_000000000128377",
-    "name": "[부산] 소상공인 에너지바우처 지급 신청기간 연장 공고",
-    "desc": "부산시 소재 소상공인의 공공요금 및 유류비 등 고정비 부담 완화를 위한 「부산시 소상공인 에너지바우처 지급사업」 신청기간 연장을 다음과 같이 공고합니다.☞ ‘25년 또는 ’26년 연 매출액 0원 초과 3억원 이하인 소상공인- 개업연월일이 2026년 8월 31일 이전(당일 포함)인 사업자&nbsp;※사업자등록증상 개업연월일 기준- 신청 당시 휴ㆍ폐업 상태가 ",
-    "org": "부산광역시",
+    "id": "PBLN_000000000126517",
+    "name": "[경남] 김해시 2026년 하반기 소상공인 육성자금 지원계획 공고",
+    "desc": "소상공인 대출자금 이자지원으로 소상공인의 안정적인 경영환경 조성 및 민생경제 활성화 도모를 위한 2026년 하반기 김해시 소상공인 육성자금 지원계획을 다음과 같이 공고합니다.☞&nbsp;김해시에 사업장을 두고 사업자등록을 한 소상공인- 광업ㆍ제조업ㆍ건설업ㆍ운수업 : 상시종업원 10인 미만 업체- 그 외의 업종&nbsp; : 상시종업원 5인 미만 업체☞&nb",
+    "org": "경상남도",
     "target": "소상공인",
-    "how": "온라인 접수 (동백전 앱)\r\n※ 에너지바우처 전담 오프라인 민원센터 : 시청 1층(12.31.까지 운영)\r\n※ 자세한 신청방법 공고문 참조",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128377",
-    "region": "부산",
-    "deadline": "2026-12-31",
-    "trend_score": 67.6,
-    "collected_date": "2026-12-14"
+    "how": "※ 대출방식별 지원절차 및 신청방법 상이 공고문 3, 4p 참조",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126517",
+    "region": "경남",
+    "deadline": "예산소진시",
+    "trend_score": 67.12,
+    "collected_date": "2026-11-05"
   },
   {
     "id": "PBLN_000000000128208",
@@ -61,7 +61,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128208",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-12-01"
   },
   {
@@ -74,7 +74,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128129",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-26"
   },
   {
@@ -87,7 +87,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127565",
     "region": "경북",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-05"
   },
   {
@@ -100,7 +100,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127501",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-05"
   },
   {
@@ -113,7 +113,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127427",
     "region": "충북",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-05"
   },
   {
@@ -126,7 +126,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127285",
     "region": "경남",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-05"
   },
   {
@@ -139,7 +139,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126643",
     "region": "부산",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-05"
   },
   {
@@ -152,7 +152,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126597",
     "region": "전북",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-05"
   },
   {
@@ -165,7 +165,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126494",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-05"
   },
   {
@@ -178,7 +178,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126186",
     "region": "대구",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-05"
   },
   {
@@ -191,7 +191,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126184",
     "region": "대구",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-05"
   },
   {
@@ -204,7 +204,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126132",
     "region": "충북",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-05"
   },
   {
@@ -217,7 +217,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125737",
     "region": "제주",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-05"
   },
   {
@@ -230,7 +230,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124915",
     "region": "대전",
     "deadline": "2026-12-31",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-05"
   },
   {
@@ -243,7 +243,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124861",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-05"
   },
   {
@@ -256,7 +256,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124179",
     "region": "광주",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-05"
   },
   {
@@ -269,7 +269,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123770",
     "region": "전국",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-05"
   },
   {
@@ -282,7 +282,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120889",
     "region": "광주",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-05"
   },
   {
@@ -295,7 +295,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120268",
     "region": "강원",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-05"
   },
   {
@@ -308,7 +308,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120241",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-05"
   },
   {
@@ -321,7 +321,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120177",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-05"
   },
   {
@@ -334,7 +334,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120158",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-05"
   },
   {
@@ -347,7 +347,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117950",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 1.61,
+    "trend_score": 1.56,
     "collected_date": "2026-11-05"
   },
   {
@@ -360,7 +360,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128216",
     "region": "강원",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-12-01"
   },
   {
@@ -373,7 +373,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126944",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-11-05"
   },
   {
@@ -386,7 +386,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126594",
     "region": "전북",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-11-05"
   },
   {
@@ -399,7 +399,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126560",
     "region": "전북",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-11-05"
   },
   {
@@ -412,7 +412,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126422",
     "region": "충남",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-11-05"
   },
   {
@@ -425,7 +425,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126421",
     "region": "충남",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-11-05"
   },
   {
@@ -438,7 +438,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125411",
     "region": "강원",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-11-05"
   },
   {
@@ -451,7 +451,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125410",
     "region": "강원",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-11-05"
   },
   {
@@ -464,7 +464,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122346",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-11-05"
   },
   {
@@ -477,7 +477,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122026",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-11-05"
   },
   {
@@ -490,7 +490,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122024",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-11-05"
   },
   {
@@ -503,7 +503,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120715",
     "region": "광주",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-11-05"
   },
   {
@@ -516,7 +516,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120234",
     "region": "광주",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-11-05"
   },
   {
@@ -529,7 +529,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118881",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-11-05"
   },
   {
@@ -542,7 +542,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118880",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-11-05"
   },
   {
@@ -555,7 +555,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118879",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-11-05"
   },
   {
@@ -568,7 +568,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118341",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-11-05"
   },
   {
@@ -581,7 +581,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118064",
     "region": "대구",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-11-05"
   },
   {
@@ -594,7 +594,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117995",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-11-05"
   },
   {
@@ -607,7 +607,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117979",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-11-21"
   },
   {
@@ -620,7 +620,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117972",
     "region": "대전",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-11-28"
   },
   {
@@ -633,7 +633,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117945",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-12-03"
   },
   {
@@ -646,7 +646,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117964",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-12-05"
   },
   {
@@ -659,7 +659,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117920",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-12-09"
   },
   {
@@ -672,7 +672,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117791",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-12-12"
   },
   {
@@ -685,7 +685,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117728",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-12-12"
   },
   {
@@ -698,7 +698,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128280",
     "region": "경북",
     "deadline": "예산소진시",
-    "trend_score": 0.13,
+    "trend_score": 0.15,
     "collected_date": "2026-12-08"
   },
   {
@@ -711,176 +711,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126939",
     "region": "광주",
     "deadline": "예산소진시",
-    "trend_score": 0.1,
-    "collected_date": "2026-11-05"
-  },
-  {
-    "id": "PBLN_000000000126696",
-    "name": "[강원] 2026년 5차 중소기업육성자금 지원 변경계획 공고",
-    "desc": "「강원특별자치도 중소기업육성기금 설치 및 운용 조례」 제10조의 규정에 따라「2026년 강원특별자치도 중소기업육성자금 지원 변경계획」을 다음과 같이 변경하여 공고합니다.☞&nbsp;도내 소재(본사 또는 공장) 중소기업&nbsp; &nbsp;※ 은행 여신규정에 의한 담보능력 보유 기업☞ 경영안정자금, 창업 및 경쟁력강화자금, 특수목적 자금 지원※ 자세한 지원",
-    "org": "강원특별자치도",
-    "target": "중소기업",
-    "how": "온라인 또는 방문 접수\r\n- 온라인 : 융자관리시스템\r\n- 방문 : 각 시군 중소기업육성자금 관련 부서",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126696",
-    "region": "강원",
-    "deadline": "예산소진시",
-    "trend_score": 0.1,
-    "collected_date": "2026-11-05"
-  },
-  {
-    "id": "PBLN_000000000126068",
-    "name": "[울산] 2026년 4차 소상공인 경영안정자금 융자지원계획 공고",
-    "desc": "「소상공인기본법」제3조 및「울산광역시 중소기업육성기금조례」제12조의규정에 따라 ″2026년도 울산광역시 4차 소상공인 경영안정자금″ 융자지원계획을 아래와 같이 공고합니다.☞&nbsp;울산 소재 사업장을 둔 소상공인- 제조업, 건설업, 운송업, 광업 : 상시근로자 10명 미만 업체- 도ㆍ소매업, 음식업, 서비스업 등 : 상시근로자 5명 미만 업체☞&nbsp;",
-    "org": "울산광역시",
-    "target": "소상공인",
-    "how": "온라인 접수 (울산신용보증재단)",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126068",
-    "region": "울산",
-    "deadline": "예산소진시",
-    "trend_score": 0.1,
-    "collected_date": "2026-11-05"
-  },
-  {
-    "id": "PBLN_000000000125650",
-    "name": "[인천] 인천형 특별 경영안전자금 지원사업 NH농협은행 협업 자금 추가 지원 변경 공고",
-    "desc": "인천광역시 중소기업경영안정자금 지원 및 운용조례 제6조 규정 등에 의거 「인천형 특별 경영안정자금」 지원사업인 'NH농협은행 협업 자금' 추가 지원을 다음과 같이 변경 공고합니다.☞ 인천소재 제조업 또는 제조업관련업 중소기업- 경영안정자금 지원 업종(관내 공장을 운영중인 제조기업 또는 제조업관련업)을 영위하면서 NH농협은행&nbsp;대출이 가능한 기업- 신",
-    "org": "인천광역시",
-    "target": "중소기업",
-    "how": "온라인 접수 (비즈오케이) ",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125650",
-    "region": "인천",
-    "deadline": "예산소진시",
-    "trend_score": 0.1,
-    "collected_date": "2026-11-05"
-  },
-  {
-    "id": "PBLN_000000000125649",
-    "name": "[인천] 인천형 특별 경영안전자금 지원사업 하나은행 협업 자금 지원 변경 공고",
-    "desc": "인천광역시 중소기업경영안정자금 지원 및 운용조례 제6조 규정 등에 의거「인천형 특별 경영안정자금」 지원사업인 '하나은행 협업 자금' 지원을 다음과 같이 변경 공고합니다.☞ 인천 소재 제조업 또는 제조업관련업 중소기업- 경영안정자금 지원 업종(관내 공장을 운영중인 제조기업 또는 제조업관련업)을 영위하면서 하나은행 대출이 가능한 기업- 신청일 현재 인천시 경영",
-    "org": "인천광역시",
-    "target": "중소기업",
-    "how": "온라인 접수 (비즈오케이) ",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125649",
-    "region": "인천",
-    "deadline": "예산소진시",
-    "trend_score": 0.1,
-    "collected_date": "2026-11-05"
-  },
-  {
-    "id": "PBLN_000000000125335",
-    "name": "[제주] 2026년 중소기업육성자금 융자지원계획 변경 공고",
-    "desc": "「제주특별자치도 중소기업육성기금 조례」제6조에 따른 “2026년 제주특별자치도 중소기업육성자금 융자지원계획”을 다음과 같이 변경 공고합니다.☞&nbsp;제주특별자치도에 사업장을 둔 중소기업ㆍ소상공인※ 자세한 지원대상 공고문 참조☞ 시설투자자금, 경영안정자금, 청년창업기업 금리 지원※ 자세한 지원내용 공고문 참조",
-    "org": "제주특별자치도",
-    "target": "중소기업",
-    "how": "접수처\r\n- 제주시 : 제주시 연삼로 473 경제통상진흥원 지하1층\r\n- 서귀포시 : 서귀포시 일주동로 8532 축산업협동조합 3층",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125335",
-    "region": "제주",
-    "deadline": "예산소진시",
-    "trend_score": 0.1,
-    "collected_date": "2026-11-05"
-  },
-  {
-    "id": "PBLN_000000000124560",
-    "name": "[대구] 북구 2026년 하반기 소상공인 경영안정자금 지원사업 공고",
-    "desc": "「대구광역시 북구 소상공인 지원에 관한 조례」에 따라 경영자금 확보에 어려움을 겪고 있는 소상공인에게 저금리의 경영안정 자금 대출 및 이자를 지원하기 위한 「2026년 하반기 소상공인 경영안정자금 지원사업」을 아래와 같이 공고합니다.☞&nbsp;북구에 사업장을 두고 3개월 이상 영업 중인 소상공인☞ 대출한도 업체당 5천만원 이내 지원※ 자세한 지원내용 공고",
-    "org": "대구광역시",
-    "target": "소상공인",
-    "how": "온라인 또는 방문 접수\r\n- 접수처 : 대구신용보증재단 북지점\r\n※ 대구신용보증재단 홈페이지(http://www.dgsinbo.or.kr)에서 사전 예약 후 방문 (예약없이 방문 시 상담이 어려울 수 있습니다)\r\n- 온라인 : 보증드림 앱",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124560",
-    "region": "대구",
-    "deadline": "예산소진시",
-    "trend_score": 0.1,
-    "collected_date": "2026-11-05"
-  },
-  {
-    "id": "PBLN_000000000123711",
-    "name": "[전남] 2026년 소상공인 육성자금 지원계획 변경 공고",
-    "desc": "「전라남도 중소기업 육성기금 조례」제12조의 규정에 따라 2026년도 전라남도 소상공인 육성자금 지원계획을 다음과 같이 공고합니다.☞&nbsp;전남 소재 소상공인※ 세부사업별 지원대상 공고문 참조☞&nbsp;소상공인 창업자금,&nbsp;소상공인 경영안정자금 지원※ 자세한 지원내용 공고문 참조",
-    "org": "전남광주통합특별시",
-    "target": "소상공인",
-    "how": "방문 또는 온라인 접수\r\n- 방문 : 전남신용보증재단 각 지점 (※ 공고문 참조)\r\n- 온라인 : 보증드림’ 사이트 또는 앱\r\n※ 자세한 신청방법 공고문 참조",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123711",
-    "region": "광주",
-    "deadline": "예산소진시",
-    "trend_score": 0.1,
-    "collected_date": "2026-11-05"
-  },
-  {
-    "id": "PBLN_000000000123709",
-    "name": "[강원] 2026년 2차 소상공인 경영안정자금 지원사업 공고",
-    "desc": "강원특별자치도 소상공인의 경영안정화를 도모하고자「강원특별자치도 소상공인 지원 조례」제6조의 규정에 의하여 2026년도 강원특별자치도 소상공인 경영안정자금 지원사업을 다음과 같이 공고합니다.☞&nbsp;도내 소재 사업장을 둔 소상공인(개인사업자)※ 「소상공인기본법」에 따른 소상공인 : 광업ㆍ제조ㆍ건설ㆍ운수업(10인 미만), 그 외(5인 미만)☞ 대출금액 최대",
-    "org": "강원특별자치도",
-    "target": "소상공인",
-    "how": "온라인, 방문 접수\r\n- 접수처 : 농협ㆍ신한ㆍ국민ㆍ우리ㆍ하나은행 영업점 방문\r\n- 온라인 : 농협ㆍ신한ㆍ국민ㆍ우리ㆍ하나은행ㆍ카카오뱅크 은행 앱(App), 보증드림 앱(App), 웹페이지 \r\n※ 자세한 신청방법 공고문 참조",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123709",
-    "region": "강원",
-    "deadline": "예산소진시",
-    "trend_score": 0.1,
-    "collected_date": "2026-11-05"
-  },
-  {
-    "id": "PBLN_000000000121268",
-    "name": "[인천] 2026년 인천형 특별 경영안정자금 지원 공고(금융비용 확대 지원을 위한 하나은행 출연 및 협업)",
-    "desc": "인천광역시 중소기업경영안정자금 지원 및 운용조례 제6조의 규정에 의거 ‘2026년 인천형 특별 경영안정자금(하나은행 출연 및 협업)’지원사업을 다음과 같이 공고합니다.☞&nbsp;인천 소재 제조업 또는 제조업관련업 중소기업- 경영안정자금 지원 업종(관내 공장을 운영중인 제조기업 또는 제조업관련업)을 영위하면서 하나은행 대출이 가능한 기업☞&nbsp;은행 대",
-    "org": "인천광역시",
-    "target": "중소기업",
-    "how": "온라인 접수 (비즈오케이 홈페이지)",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121268",
-    "region": "인천",
-    "deadline": "예산소진시",
-    "trend_score": 0.1,
-    "collected_date": "2026-11-05"
-  },
-  {
-    "id": "PBLN_000000000121243",
-    "name": "[울산] 2026년 중소기업 AI인프라 육성자금 지원계획 변경 공고",
-    "desc": "「울산광역시 중소기업육성기금 조례」 제12조의 규정에 의거 「2026년 중소기업 AI인프라 육성자금 지원계획 변경 공고」를 다음과 같이 공고합니다.☞&nbsp;관내 사업장을 두었거나 둘 예정인 중소기업(자금사용처가 관내인 경우)※ 자세한 지원대상 공고문 참☞&nbsp;AI인프라자금(시설자금 업체당 최대 8억 이내, 경영안정자금(운전자금) 업체당 최대 6억 ",
-    "org": "울산광역시",
-    "target": "중소기업",
-    "how": "온라인 접수 (울산경제일자리진흥원 기금융자관리시스템)\r\n※ 반드시 「신청서 작성요령, p.18」을 참고하여 작성",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121243",
-    "region": "울산",
-    "deadline": "예산소진시",
-    "trend_score": 0.1,
-    "collected_date": "2026-11-05"
-  },
-  {
-    "id": "PBLN_000000000120618",
-    "name": "[충북] 충주시 2026년 중소기업육성기금 지원계획 변경 공고",
-    "desc": "「충주시 중소기업육성기금 설치와 운용 조례」 제9조의 규정에 의거 2026년 충주시 중소기업육성기금 지원계획을 다음과 같이 변경 공고합니다.☞&nbsp;충주시에 사업장을 둔 「중소기업기본법」의 적용을 받는 중소기업으로서 「별첨1」의 ‘자금별 지원조건’의 융자대상에 해당하는 기업☞&nbsp;기업의 원활한 자금조달을 위한 융자에 대한 이자지원- 경영안정자금, ",
-    "org": "충청북도",
-    "target": "중소기업",
-    "how": "우편 및 방문 접수\r\n- 접수처 : 충주시청 투자유치과",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120618",
-    "region": "충북",
-    "deadline": "예산소진시",
-    "trend_score": 0.1,
-    "collected_date": "2026-11-05"
-  },
-  {
-    "id": "PBLN_000000000118131",
-    "name": "[광주] 2026년 상반기 일반경영안정자금 지원 공고",
-    "desc": "「광주광역시 중소기업육성기금 특별회계설치 및 운용조례」 제7조의 규정에 따라 2026년도 상반기 일반경영안정자금 지원 계획을 다음과 같이 공고합니다.☞ 광주광역시 내&nbsp;중소 제조업체 및 제조업 관련 서비스업체, 지식서비스업체 등☞&nbsp;지원 한도액 업체당 3억원 이내 일반경영안정자금 지원※ 프리(PRE)-명품강소기업, 명품강소기업, 일자리우수기업",
-    "org": "전남광주통합특별시",
-    "target": "중소기업",
-    "how": "- 접수처 : (재)광주광역시경제진흥상생일자리재단\r\n※<기금융자관리시스템>상 온라인 접수 및 서류 제출",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118131",
-    "region": "광주",
-    "deadline": "예산소진시",
-    "trend_score": 0.1,
-    "collected_date": "2026-11-05"
-  },
-  {
-    "id": "PBLN_000000000118017",
-    "name": "[인천] 2026년 중소기업육성자금 지원계획 공고",
-    "desc": "「인천광역시 중소기업경영안정자금 지원 및 운용조례」 제6조및 「인천광역시 중소기업 육성기금 설치 및 운용조례」 제13조의 규정에 의거 2026년도 인천광역시 중소기업육성자금지원계획을 다음과 같이 공고합니다.☞&nbsp;인천소재 제조업 또는 제조업관련업 중소기업 등※ 자금별 지원대상 상이, 공고문 참조☞ 경영안정자금(이자차액보전, 매출채권보험 보험료, 협약보",
-    "org": "인천광역시",
-    "target": "중소기업",
-    "how": "온라인 또는 방문 접수\n- 온라인 접수 : 비즈오케이\n※ 자금별 신청방법 상이하므로 공고문 참조",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118017",
-    "region": "인천",
-    "deadline": "예산소진시",
-    "trend_score": 0.1,
+    "trend_score": 0,
     "collected_date": "2026-11-05"
   },
   {
@@ -918,6 +749,19 @@
     "how": "방문 접수\r\n- 접수처 : 영도구청 4층 경제산업과",
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126734",
     "region": "부산",
+    "deadline": "예산소진시",
+    "trend_score": 0,
+    "collected_date": "2026-11-05"
+  },
+  {
+    "id": "PBLN_000000000126696",
+    "name": "[강원] 2026년 5차 중소기업육성자금 지원 변경계획 공고",
+    "desc": "「강원특별자치도 중소기업육성기금 설치 및 운용 조례」 제10조의 규정에 따라「2026년 강원특별자치도 중소기업육성자금 지원 변경계획」을 다음과 같이 변경하여 공고합니다.☞&nbsp;도내 소재(본사 또는 공장) 중소기업&nbsp; &nbsp;※ 은행 여신규정에 의한 담보능력 보유 기업☞ 경영안정자금, 창업 및 경쟁력강화자금, 특수목적 자금 지원※ 자세한 지원",
+    "org": "강원특별자치도",
+    "target": "중소기업",
+    "how": "온라인 또는 방문 접수\r\n- 온라인 : 융자관리시스템\r\n- 방문 : 각 시군 중소기업육성자금 관련 부서",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126696",
+    "region": "강원",
     "deadline": "예산소진시",
     "trend_score": 0,
     "collected_date": "2026-11-05"
@@ -962,6 +806,19 @@
     "collected_date": "2026-11-05"
   },
   {
+    "id": "PBLN_000000000126068",
+    "name": "[울산] 2026년 4차 소상공인 경영안정자금 융자지원계획 공고",
+    "desc": "「소상공인기본법」제3조 및「울산광역시 중소기업육성기금조례」제12조의규정에 따라 ″2026년도 울산광역시 4차 소상공인 경영안정자금″ 융자지원계획을 아래와 같이 공고합니다.☞&nbsp;울산 소재 사업장을 둔 소상공인- 제조업, 건설업, 운송업, 광업 : 상시근로자 10명 미만 업체- 도ㆍ소매업, 음식업, 서비스업 등 : 상시근로자 5명 미만 업체☞&nbsp;",
+    "org": "울산광역시",
+    "target": "소상공인",
+    "how": "온라인 접수 (울산신용보증재단)",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126068",
+    "region": "울산",
+    "deadline": "예산소진시",
+    "trend_score": 0,
+    "collected_date": "2026-11-05"
+  },
+  {
     "id": "PBLN_000000000126051",
     "name": "[전남광주] 2026년 하반기 구조고도화자금 지원 계획 공고",
     "desc": "「광주광역시 중소기업육성기금 특별회계설치 및 운용조례」 제7조의 규정에 따라 2026년도 하반기 구조고도화자금 지원 계획을 다음과 같이 공고합니다.☞&nbsp;전남광주통합특별시 관내 구(5개 자치구)에 소재한 다음의 각 업체- 공장 및 제조업장을 소유 또는 임차 중인 중소 제조업체 (표준산업분류코드 제조업 10-34) [붙임 1]- 제조업 관련 서비스업체 ",
@@ -988,6 +845,32 @@
     "collected_date": "2026-11-05"
   },
   {
+    "id": "PBLN_000000000125650",
+    "name": "[인천] 인천형 특별 경영안전자금 지원사업 NH농협은행 협업 자금 추가 지원 변경 공고",
+    "desc": "인천광역시 중소기업경영안정자금 지원 및 운용조례 제6조 규정 등에 의거 「인천형 특별 경영안정자금」 지원사업인 'NH농협은행 협업 자금' 추가 지원을 다음과 같이 변경 공고합니다.☞ 인천소재 제조업 또는 제조업관련업 중소기업- 경영안정자금 지원 업종(관내 공장을 운영중인 제조기업 또는 제조업관련업)을 영위하면서 NH농협은행&nbsp;대출이 가능한 기업- 신",
+    "org": "인천광역시",
+    "target": "중소기업",
+    "how": "온라인 접수 (비즈오케이) ",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125650",
+    "region": "인천",
+    "deadline": "예산소진시",
+    "trend_score": 0,
+    "collected_date": "2026-11-05"
+  },
+  {
+    "id": "PBLN_000000000125649",
+    "name": "[인천] 인천형 특별 경영안전자금 지원사업 하나은행 협업 자금 지원 변경 공고",
+    "desc": "인천광역시 중소기업경영안정자금 지원 및 운용조례 제6조 규정 등에 의거「인천형 특별 경영안정자금」 지원사업인 '하나은행 협업 자금' 지원을 다음과 같이 변경 공고합니다.☞ 인천 소재 제조업 또는 제조업관련업 중소기업- 경영안정자금 지원 업종(관내 공장을 운영중인 제조기업 또는 제조업관련업)을 영위하면서 하나은행 대출이 가능한 기업- 신청일 현재 인천시 경영",
+    "org": "인천광역시",
+    "target": "중소기업",
+    "how": "온라인 접수 (비즈오케이) ",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125649",
+    "region": "인천",
+    "deadline": "예산소진시",
+    "trend_score": 0,
+    "collected_date": "2026-11-05"
+  },
+  {
     "id": "PBLN_000000000125499",
     "name": "[서울] 용산구 이태원 1ㆍ2동 대상 특별 중소기업육성기금 융자지원계획 공고",
     "desc": "「서울특별시 용산구 중소기업 육성기금 설치 및 운용조례」제12조의 규정에 의하여 이태원 1ㆍ2동 대상 특별 중소기업육성기금 융자지원계획을 다음과 같이 공고합니다.☞&nbsp;이태원 1ㆍ2동 내 매장형 업체를 운영 중인 중소기업자 및 소상공인☞ 중소기업(3억원 이내), 소상공인(1억원 이내) 융자한도 지원※ 자세한 지원내용 공고문 참조&nbsp;",
@@ -996,6 +879,32 @@
     "how": "방문 접수\r\n- 접수처 : 용산구청 우리은행 중소기업육성기금 원스톱서비스 창구\r\n※ 단, 신용보증서로 담보제공 시 신용보증재단 용산종합지원센터(남영역 1번출구 하차)에서 사전상담 필수\r\n※ 자세한 신청방법 공고문 참조 ",
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125499",
     "region": "서울",
+    "deadline": "예산소진시",
+    "trend_score": 0,
+    "collected_date": "2026-11-05"
+  },
+  {
+    "id": "PBLN_000000000125335",
+    "name": "[제주] 2026년 중소기업육성자금 융자지원계획 변경 공고",
+    "desc": "「제주특별자치도 중소기업육성기금 조례」제6조에 따른 “2026년 제주특별자치도 중소기업육성자금 융자지원계획”을 다음과 같이 변경 공고합니다.☞&nbsp;제주특별자치도에 사업장을 둔 중소기업ㆍ소상공인※ 자세한 지원대상 공고문 참조☞ 시설투자자금, 경영안정자금, 청년창업기업 금리 지원※ 자세한 지원내용 공고문 참조",
+    "org": "제주특별자치도",
+    "target": "중소기업",
+    "how": "접수처\r\n- 제주시 : 제주시 연삼로 473 경제통상진흥원 지하1층\r\n- 서귀포시 : 서귀포시 일주동로 8532 축산업협동조합 3층",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125335",
+    "region": "제주",
+    "deadline": "예산소진시",
+    "trend_score": 0,
+    "collected_date": "2026-11-05"
+  },
+  {
+    "id": "PBLN_000000000124560",
+    "name": "[대구] 북구 2026년 하반기 소상공인 경영안정자금 지원사업 공고",
+    "desc": "「대구광역시 북구 소상공인 지원에 관한 조례」에 따라 경영자금 확보에 어려움을 겪고 있는 소상공인에게 저금리의 경영안정 자금 대출 및 이자를 지원하기 위한 「2026년 하반기 소상공인 경영안정자금 지원사업」을 아래와 같이 공고합니다.☞&nbsp;북구에 사업장을 두고 3개월 이상 영업 중인 소상공인☞ 대출한도 업체당 5천만원 이내 지원※ 자세한 지원내용 공고",
+    "org": "대구광역시",
+    "target": "소상공인",
+    "how": "온라인 또는 방문 접수\r\n- 접수처 : 대구신용보증재단 북지점\r\n※ 대구신용보증재단 홈페이지(http://www.dgsinbo.or.kr)에서 사전 예약 후 방문 (예약없이 방문 시 상담이 어려울 수 있습니다)\r\n- 온라인 : 보증드림 앱",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124560",
+    "region": "대구",
     "deadline": "예산소진시",
     "trend_score": 0,
     "collected_date": "2026-11-05"
@@ -1022,6 +931,32 @@
     "how": "방문 또는 우편 접수\r\n- 접수처 : (우)52789 진주시 동진로 155, 진주시 기업통상과(시청 3층)",
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123907",
     "region": "경남",
+    "deadline": "예산소진시",
+    "trend_score": 0,
+    "collected_date": "2026-11-05"
+  },
+  {
+    "id": "PBLN_000000000123711",
+    "name": "[전남] 2026년 소상공인 육성자금 지원계획 변경 공고",
+    "desc": "「전라남도 중소기업 육성기금 조례」제12조의 규정에 따라 2026년도 전라남도 소상공인 육성자금 지원계획을 다음과 같이 공고합니다.☞&nbsp;전남 소재 소상공인※ 세부사업별 지원대상 공고문 참조☞&nbsp;소상공인 창업자금,&nbsp;소상공인 경영안정자금 지원※ 자세한 지원내용 공고문 참조",
+    "org": "전남광주통합특별시",
+    "target": "소상공인",
+    "how": "방문 또는 온라인 접수\r\n- 방문 : 전남신용보증재단 각 지점 (※ 공고문 참조)\r\n- 온라인 : 보증드림’ 사이트 또는 앱\r\n※ 자세한 신청방법 공고문 참조",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123711",
+    "region": "광주",
+    "deadline": "예산소진시",
+    "trend_score": 0,
+    "collected_date": "2026-11-05"
+  },
+  {
+    "id": "PBLN_000000000123709",
+    "name": "[강원] 2026년 2차 소상공인 경영안정자금 지원사업 공고",
+    "desc": "강원특별자치도 소상공인의 경영안정화를 도모하고자「강원특별자치도 소상공인 지원 조례」제6조의 규정에 의하여 2026년도 강원특별자치도 소상공인 경영안정자금 지원사업을 다음과 같이 공고합니다.☞&nbsp;도내 소재 사업장을 둔 소상공인(개인사업자)※ 「소상공인기본법」에 따른 소상공인 : 광업ㆍ제조ㆍ건설ㆍ운수업(10인 미만), 그 외(5인 미만)☞ 대출금액 최대",
+    "org": "강원특별자치도",
+    "target": "소상공인",
+    "how": "온라인, 방문 접수\r\n- 접수처 : 농협ㆍ신한ㆍ국민ㆍ우리ㆍ하나은행 영업점 방문\r\n- 온라인 : 농협ㆍ신한ㆍ국민ㆍ우리ㆍ하나은행ㆍ카카오뱅크 은행 앱(App), 보증드림 앱(App), 웹페이지 \r\n※ 자세한 신청방법 공고문 참조",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123709",
+    "region": "강원",
     "deadline": "예산소진시",
     "trend_score": 0,
     "collected_date": "2026-11-05"
@@ -1066,6 +1001,32 @@
     "collected_date": "2026-11-05"
   },
   {
+    "id": "PBLN_000000000121268",
+    "name": "[인천] 2026년 인천형 특별 경영안정자금 지원 공고(금융비용 확대 지원을 위한 하나은행 출연 및 협업)",
+    "desc": "인천광역시 중소기업경영안정자금 지원 및 운용조례 제6조의 규정에 의거 ‘2026년 인천형 특별 경영안정자금(하나은행 출연 및 협업)’지원사업을 다음과 같이 공고합니다.☞&nbsp;인천 소재 제조업 또는 제조업관련업 중소기업- 경영안정자금 지원 업종(관내 공장을 운영중인 제조기업 또는 제조업관련업)을 영위하면서 하나은행 대출이 가능한 기업☞&nbsp;은행 대",
+    "org": "인천광역시",
+    "target": "중소기업",
+    "how": "온라인 접수 (비즈오케이 홈페이지)",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121268",
+    "region": "인천",
+    "deadline": "예산소진시",
+    "trend_score": 0,
+    "collected_date": "2026-11-05"
+  },
+  {
+    "id": "PBLN_000000000121243",
+    "name": "[울산] 2026년 중소기업 AI인프라 육성자금 지원계획 변경 공고",
+    "desc": "「울산광역시 중소기업육성기금 조례」 제12조의 규정에 의거 「2026년 중소기업 AI인프라 육성자금 지원계획 변경 공고」를 다음과 같이 공고합니다.☞&nbsp;관내 사업장을 두었거나 둘 예정인 중소기업(자금사용처가 관내인 경우)※ 자세한 지원대상 공고문 참☞&nbsp;AI인프라자금(시설자금 업체당 최대 8억 이내, 경영안정자금(운전자금) 업체당 최대 6억 ",
+    "org": "울산광역시",
+    "target": "중소기업",
+    "how": "온라인 접수 (울산경제일자리진흥원 기금융자관리시스템)\r\n※ 반드시 「신청서 작성요령, p.18」을 참고하여 작성",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121243",
+    "region": "울산",
+    "deadline": "예산소진시",
+    "trend_score": 0,
+    "collected_date": "2026-11-05"
+  },
+  {
     "id": "PBLN_000000000121214",
     "name": "[광주ㆍ전북ㆍ전남] 2026년 광주ㆍ호남권 거점기업 육성 금융지원 공고",
     "desc": "「광주광역시 중소기업육성기금 특별회계설치 및 운용조례」 제7조의 규정에 따라 2026년도 광주ㆍ호남권 거점기업 육성 금융지원 계획을 다음과 같이 공고합니다.☞&nbsp;다음의 지원 대상 중 어느 하나에 해당하면서 보증기관(신용보증기금ㆍ기술보증기금)의 보증을 담보로 하면서 하나은행에서 대출실행하는 업체- 공장 및 제조업장을 소유하거나 임차 중인 중소 제조업체",
@@ -1088,6 +1049,19 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120829",
     "region": "울산",
     "deadline": "상시",
+    "trend_score": 0,
+    "collected_date": "2026-11-05"
+  },
+  {
+    "id": "PBLN_000000000120618",
+    "name": "[충북] 충주시 2026년 중소기업육성기금 지원계획 변경 공고",
+    "desc": "「충주시 중소기업육성기금 설치와 운용 조례」 제9조의 규정에 의거 2026년 충주시 중소기업육성기금 지원계획을 다음과 같이 변경 공고합니다.☞&nbsp;충주시에 사업장을 둔 「중소기업기본법」의 적용을 받는 중소기업으로서 「별첨1」의 ‘자금별 지원조건’의 융자대상에 해당하는 기업☞&nbsp;기업의 원활한 자금조달을 위한 융자에 대한 이자지원- 경영안정자금, ",
+    "org": "충청북도",
+    "target": "중소기업",
+    "how": "우편 및 방문 접수\r\n- 접수처 : 충주시청 투자유치과",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120618",
+    "region": "충북",
+    "deadline": "예산소진시",
     "trend_score": 0,
     "collected_date": "2026-11-05"
   },
@@ -1300,6 +1274,19 @@
     "collected_date": "2026-11-05"
   },
   {
+    "id": "PBLN_000000000118131",
+    "name": "[광주] 2026년 상반기 일반경영안정자금 지원 공고",
+    "desc": "「광주광역시 중소기업육성기금 특별회계설치 및 운용조례」 제7조의 규정에 따라 2026년도 상반기 일반경영안정자금 지원 계획을 다음과 같이 공고합니다.☞ 광주광역시 내&nbsp;중소 제조업체 및 제조업 관련 서비스업체, 지식서비스업체 등☞&nbsp;지원 한도액 업체당 3억원 이내 일반경영안정자금 지원※ 프리(PRE)-명품강소기업, 명품강소기업, 일자리우수기업",
+    "org": "전남광주통합특별시",
+    "target": "중소기업",
+    "how": "- 접수처 : (재)광주광역시경제진흥상생일자리재단\r\n※<기금융자관리시스템>상 온라인 접수 및 서류 제출",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118131",
+    "region": "광주",
+    "deadline": "예산소진시",
+    "trend_score": 0,
+    "collected_date": "2026-11-05"
+  },
+  {
     "id": "PBLN_000000000118094",
     "name": "[서울] 관악구 2026년 상반기 중소기업육성기금 융자지원 계획 공고",
     "desc": "「서울특별시 관악구 중소기업육성기금 설치 및 운용 조례」 제7조 및 제8조에 따라 관악구 중소기업육성기금 융자지원 계획을 아래와 같이 공고합니다.☞ 관악구에 사업장을 두고 사업자등록한 지 6개월 경과한 관내 중소기업자 및 소상공인☞&nbsp;중소기업 1억원 이내, 소상공인 5천만원 이내 융자 지원",
@@ -1321,6 +1308,19 @@
     "how": "신한은행(관내 전지점)ㆍ우리은행(양재남금융센터점) 접수",
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118093",
     "region": "서울",
+    "deadline": "예산소진시",
+    "trend_score": 0,
+    "collected_date": "2026-11-05"
+  },
+  {
+    "id": "PBLN_000000000118017",
+    "name": "[인천] 2026년 중소기업육성자금 지원계획 공고",
+    "desc": "「인천광역시 중소기업경영안정자금 지원 및 운용조례」 제6조및 「인천광역시 중소기업 육성기금 설치 및 운용조례」 제13조의 규정에 의거 2026년도 인천광역시 중소기업육성자금지원계획을 다음과 같이 공고합니다.☞&nbsp;인천소재 제조업 또는 제조업관련업 중소기업 등※ 자금별 지원대상 상이, 공고문 참조☞ 경영안정자금(이자차액보전, 매출채권보험 보험료, 협약보",
+    "org": "인천광역시",
+    "target": "중소기업",
+    "how": "온라인 또는 방문 접수\n- 온라인 접수 : 비즈오케이\n※ 자금별 신청방법 상이하므로 공고문 참조",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118017",
+    "region": "인천",
     "deadline": "예산소진시",
     "trend_score": 0,
     "collected_date": "2026-11-05"
@@ -1389,6 +1389,32 @@
     "deadline": "예산소진시",
     "trend_score": 0,
     "collected_date": "2026-12-12"
+  },
+  {
+    "id": "PBLN_000000000117656",
+    "name": "[강원] 양양군 2026년 중소기업육성자금 지원계획 공고",
+    "desc": "「양양군 지역경제 촉진 등에 관한 조례 시행규칙」제11조의 규정에 의하여 2026년도 양양군 중소기업육성자금 지원계획을 다음과 같이 공고합니다.☞&nbsp;양양군 소재 중소기업 및 소상공인- 법인사업체 : 양양군 관내에 본사, 주사무소 또는 사업장을 두고 있는 업체- 개인사업자 : 양양군 관내에 사업장 및 대표자 주소를 두고 있는 자☞&nbsp;운전자금, ",
+    "org": "강원특별자치도",
+    "target": "중소기업",
+    "how": "방문 접수\n- 접수처: 양양군청 3층 경제에너지과 기업지원팀\n※ 협약 금융기관과 사전 대출상담 후 양양군청에 서류 제출\n- 금융기관 : NH농협은행 양양군지부, 강현농협, 서광농협, 속초양양축협, 신한은행 양양지점, 양양농협, 양양새마을금고, 양양신용협동조합, 하조대농협\n※ 자세한 신청방법 공고문 참조",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117656",
+    "region": "강원",
+    "deadline": "예산소진시",
+    "trend_score": 0,
+    "collected_date": "2026-12-16"
+  },
+  {
+    "id": "PBLN_000000000128405",
+    "name": "[충남] 청양군 청년창업공간 누구나가게 본점ㆍ정산점 A구역 창업도전자 모집 공고",
+    "desc": "청양군에서는 지역 청년의 창업 활성화를 위해 청년창업공간 누구나가게 운영지원을 하고 있습니다. 이와 관련하여 「누구나가게 본점, 정산점 A구역」을 성실하게 운영할 청년 창업도전자를 다음과 같이 모집하오니 많은 관심과 참여 바랍니다.☞ 창업을 희망하는 미창업 청년- 청양군에 주소가 있는 청년(18세~45세)- 청양군에 주소가 없더라도 창업전에는 청양군에 주소",
+    "org": "충청남도",
+    "target": "창업벤처",
+    "how": "방문 접수\r\n- 접수처 : 청양군청 자치행정과(2F) 인구청년팀",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128405",
+    "region": "충남",
+    "deadline": "2026-12-24",
+    "trend_score": 0,
+    "collected_date": "2026-12-16"
   },
   {
     "id": "PBLN_000000000128381",
@@ -1560,6 +1586,32 @@
     "collected_date": "2026-11-05"
   },
   {
+    "id": "PBLN_000000000128398",
+    "name": "소상공인 경영안정 바우처 지원사업 시행 수정 공고",
+    "desc": "소상공인의 경영부담 완화를 위한「소상공인 경영안정 바우처 지원사업」시행계획을 다음과 같이 수정 공고합니다.☞ '25년 연 매출액 0원 초과 1억 400만원 미만이며, 영업중인 소상공인☞&nbsp;소상공인 1개사당 25만원 한도로 바우처 사용 지원- 바우처 사용처 : 공과금, 4대 보험료, 차량연료비, 전통시장 화재공제료&lt;주요 변경사항&gt;ㅇ 접수 마",
+    "org": "중소벤처기업부",
+    "target": "소상공인",
+    "how": "온라인 접수(소상공인 24 또는 소상공인경영안정바우처.kr)\r\n※ (2부제 운영) 원활한 신청을 위해 2월 9일(월) ~ 10일(화), 2일간은 사업자등록번호 끝자리 기준으로 2부제 운영(홀ㆍ짝제)\r\n※ 2월 11일(수)부터는 사업자등록번호와 관계 없이 자유롭게 신청 가능",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128398",
+    "region": "전국",
+    "deadline": "예산소진시",
+    "trend_score": 0,
+    "collected_date": "2026-12-16"
+  },
+  {
+    "id": "PBLN_000000000128395",
+    "name": "[경기] 광명시 2026년 상권친화형 도시조성 지원사업 사업 소상공인 분야 변경 공고",
+    "desc": "2026년 경기도 상권친화형 도시조성 사업의 원활한 추진을 위해 소상공인 분야 지원사업을 다음과 같이 변경 공고하오니, 사업 참여를 희망하는 소상공인께서는 많은 관심과 참여 바랍니다.☞ 광명시 관내 소상공인, 예비창업자 등※ 사업별 지원대상 상이하므로 자세한 사항 공고문 참조☞ 핵점포 육성사업, 메뉴개발 지원사업, 장인대학 2기 운영, 찾아가는 온라인 마케",
+    "org": "경기도",
+    "target": "소상공인",
+    "how": "방문 또는 이메일 접수\r\n- 접수처 : 광명시청 일자리경제과 소상공인지원팀 (현대테라타워광명 301호)\r\n- 이메일 : hyojj0902@korea.kr\r\n※ 이메일 접수 시 메일 제목 및 파일명 ‘사업명_이름’",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128395",
+    "region": "경기",
+    "deadline": "상시",
+    "trend_score": 0,
+    "collected_date": "2026-12-16"
+  },
+  {
     "id": "PBLN_000000000128355",
     "name": "[경북] 예천군 2027년 소상공인 경영안정 지원사업 공고",
     "desc": "「예천군 소상공인 지원에 관한 조례」제3조에 따라 소상공인에게 맞춤형 지원으로 사업 경쟁력을 강화하고자 2027년도 예천군 소상공인 경영안정 지원사업을 다음과 같이 공고합니다.☞ 예천군 관내에 사업장을 두고 해당사업을 1년 이상 영위하고 있는 소상공인※ 2026. 12. 31. 기준, 사업자등록증상 개업일로부터 1년 이상☞&nbsp;시설개선, 장비구입 지원",
@@ -1649,19 +1701,6 @@
     "deadline": "2026-12-18",
     "trend_score": 0,
     "collected_date": "2026-12-01"
-  },
-  {
-    "id": "PBLN_000000000128100",
-    "name": "[경북] 성주군 2026년 골목형상점가 모집 공고",
-    "desc": "성주군에서는 경기불황으로 침체된 지역상권을 활성화하고 소상공인을 지원하기 위해「성주군 골목형상점가」를 다음과 같이 모집합니다.☞&nbsp;상인조직이 결성되어 있는 성주군 소재 골목상권 공동체-「소상공인기본법」 제2조에 따른 소상공인이 운영하는 점포가 2,000㎡ 이내 면적에 15개 이상 밀집해 있는 구역-「전통시장법」제2조제3호에 따른 상인조직이 결성되어있",
-    "org": "경상북도",
-    "target": "소상공인",
-    "how": "방문 접수\r\n- 접수처 : 성주군 성주읍 성주로 3200, 별관 2층 경제교통과 지역경제팀",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128100",
-    "region": "경북",
-    "deadline": "2026-12-15",
-    "trend_score": 0,
-    "collected_date": "2026-11-25"
   },
   {
     "id": "PBLN_000000000127939",
