@@ -9,7 +9,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128098",
     "region": "전국",
     "deadline": "예산소진시",
-    "trend_score": 76.37,
+    "trend_score": 73.85,
     "collected_date": "2026-11-25"
   },
   {
@@ -22,7 +22,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120023",
     "region": "경남",
     "deadline": "예산소진시",
-    "trend_score": 76.37,
+    "trend_score": 73.85,
     "collected_date": "2026-11-05"
   },
   {
@@ -35,7 +35,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126517",
     "region": "경남",
     "deadline": "예산소진시",
-    "trend_score": 71.28,
+    "trend_score": 70.58,
     "collected_date": "2026-11-05"
   },
   {
@@ -48,7 +48,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128377",
     "region": "부산",
     "deadline": "2026-12-31",
-    "trend_score": 68.31,
+    "trend_score": 66.8,
     "collected_date": "2026-12-14"
   },
   {
@@ -61,7 +61,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128208",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-12-01"
   },
   {
@@ -74,7 +74,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128129",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-11-26"
   },
   {
@@ -87,7 +87,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127565",
     "region": "경북",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-11-05"
   },
   {
@@ -100,7 +100,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127501",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-11-05"
   },
   {
@@ -113,7 +113,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127427",
     "region": "충북",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-11-05"
   },
   {
@@ -126,7 +126,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127285",
     "region": "경남",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-11-05"
   },
   {
@@ -139,7 +139,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126643",
     "region": "부산",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-11-05"
   },
   {
@@ -152,7 +152,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126597",
     "region": "전북",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-11-05"
   },
   {
@@ -165,7 +165,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126494",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-11-05"
   },
   {
@@ -178,7 +178,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126186",
     "region": "대구",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-11-05"
   },
   {
@@ -191,7 +191,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126184",
     "region": "대구",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-11-05"
   },
   {
@@ -204,7 +204,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125737",
     "region": "제주",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-11-05"
   },
   {
@@ -217,7 +217,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124915",
     "region": "대전",
     "deadline": "2026-12-31",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-11-05"
   },
   {
@@ -230,7 +230,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124861",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-11-05"
   },
   {
@@ -243,7 +243,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124179",
     "region": "광주",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-11-05"
   },
   {
@@ -256,7 +256,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123770",
     "region": "전국",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-11-05"
   },
   {
@@ -269,7 +269,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120889",
     "region": "광주",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-11-05"
   },
   {
@@ -282,7 +282,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120268",
     "region": "강원",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-11-05"
   },
   {
@@ -295,7 +295,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120241",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-11-05"
   },
   {
@@ -308,7 +308,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120177",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-11-05"
   },
   {
@@ -321,7 +321,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120158",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-11-05"
   },
   {
@@ -334,7 +334,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117950",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-11-05"
   },
   {
@@ -347,20 +347,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117646",
     "region": "강원",
     "deadline": "예산소진시",
-    "trend_score": 1.78,
-    "collected_date": "2026-12-17"
-  },
-  {
-    "id": "PBLN_000000000117644",
-    "name": "[강원] 화천군 2026년 중소기업 및 소상공인 육성자금 융자추천 및 이차보전 지원계획 공고",
-    "desc": "「화천군 지역경제촉진 등에 관한 조례」 제11조의 규정에 따라 화천군 중소기업 및 소상공인 육성을 위한 육성자금 융자추천 및 이차보전 계획을 다음과 같이 공고합니다.​☞&nbsp;「중소기업기본법시행령」 제2조 및 제3조의 규정에 의한 중소기업으로서 화천군에 소재하며「부가가치세법」 제5조제1항의 규정에 의하여 사업자등록을 필한 다음 각 호의 어느 하나에 해당",
-    "org": "강원특별자치도",
-    "target": "중소기업",
-    "how": "방문 접수\n- 접수처 : 화천군청 지역경제과",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117644",
-    "region": "강원",
-    "deadline": "예산소진시",
-    "trend_score": 1.78,
+    "trend_score": 1.74,
     "collected_date": "2026-12-17"
   },
   {
@@ -373,7 +360,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128216",
     "region": "강원",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-12-01"
   },
   {
@@ -386,7 +373,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126944",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-11-05"
   },
   {
@@ -399,7 +386,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126594",
     "region": "전북",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-11-05"
   },
   {
@@ -412,7 +399,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126560",
     "region": "전북",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-11-05"
   },
   {
@@ -425,7 +412,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126422",
     "region": "충남",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-11-05"
   },
   {
@@ -438,7 +425,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126421",
     "region": "충남",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-11-05"
   },
   {
@@ -451,7 +438,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125411",
     "region": "강원",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-11-05"
   },
   {
@@ -464,7 +451,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125410",
     "region": "강원",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-11-05"
   },
   {
@@ -477,7 +464,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122346",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-11-05"
   },
   {
@@ -490,7 +477,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122026",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-11-05"
   },
   {
@@ -503,7 +490,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122024",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-11-05"
   },
   {
@@ -516,7 +503,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120715",
     "region": "광주",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-11-05"
   },
   {
@@ -529,7 +516,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120234",
     "region": "광주",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-11-05"
   },
   {
@@ -542,7 +529,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118881",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-11-05"
   },
   {
@@ -555,7 +542,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118880",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-11-05"
   },
   {
@@ -568,7 +555,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118879",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-11-05"
   },
   {
@@ -581,7 +568,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118341",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-11-05"
   },
   {
@@ -594,7 +581,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118064",
     "region": "대구",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-11-05"
   },
   {
@@ -607,7 +594,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117995",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-11-05"
   },
   {
@@ -620,7 +607,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117979",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-11-21"
   },
   {
@@ -633,7 +620,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117972",
     "region": "대전",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-11-28"
   },
   {
@@ -646,7 +633,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117945",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-12-03"
   },
   {
@@ -659,7 +646,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117964",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-12-05"
   },
   {
@@ -672,7 +659,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117920",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-12-09"
   },
   {
@@ -685,7 +672,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117791",
     "region": "인천",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-12-12"
   },
   {
@@ -698,7 +685,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117728",
     "region": "경기",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-12-12"
   },
   {
@@ -711,7 +698,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128280",
     "region": "경북",
     "deadline": "예산소진시",
-    "trend_score": 0.27,
+    "trend_score": 0.31,
     "collected_date": "2026-12-08"
   },
   {
@@ -1482,19 +1469,6 @@
     "collected_date": "2026-12-03"
   },
   {
-    "id": "PBLN_000000000127965",
-    "name": "2026년 청년창업가 정주여건 지원 창업기업 모집 공고(대구 AI 활용 청년 기술창업 지원사업)",
-    "desc": "재단법인 대구창조경제혁신센터는 대구지역 청년창업자의 안정적인 지역 정착과 지역 기반 성장을 지원하고자「2026년 AI 활용 청년 기술창업 지원사업」청년창업가 정주여건 지원 참여대상을 다음과 같이 모집하오니 많은 관심과 신청 바랍니다.☞ 대구 청년창업기업에 재직 중인 역외 청년 근로자 및 1인 청년 창업자-&nbsp;대구 소재 사업장을 둔 청년 (예비)창업기",
-    "org": "대구광역시",
-    "target": "창업벤처",
-    "how": "온라인 접수 (DASH)",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127965",
-    "region": "대구",
-    "deadline": "2026-12-17",
-    "trend_score": 0,
-    "collected_date": "2026-11-18"
-  },
-  {
     "id": "PBLN_000000000126978",
     "name": "[충북] 2026년 4분기 청년 소상공인 창업응원금 지원 참여자 모집 공고",
     "desc": "충북도내 청년 창업자의 경영의욕을 고취시키고 청년 일자리 창출 및 청년의 지역정착을 유도하고자 「청년 소상공인 창업응원금 지원」사업의 참여자를 모집하오니 도내 청년 소상공인의 많은 참여 바랍니다.☞ 주민등록증 거주지가 충북도민인 청년(19~39세) 소상공인 중 7년이내 창업한 자※ 자세한 지원대상 공고문 참조☞&nbsp;청년 소상공인 창업응원금, 교육 지원",
@@ -1597,6 +1571,19 @@
     "deadline": "예산소진시",
     "trend_score": 0,
     "collected_date": "2026-11-05"
+  },
+  {
+    "id": "PBLN_000000000128450",
+    "name": "2027년 모두의 창업 프로젝트 멘토기관 모집 공고",
+    "desc": "창의적인 아이디어를 보유한 도전자들의 지원ㆍ보육을 위해 우수한 창업지원 역량을 갖춘 모두의 창업 프로젝트 「일반/기술 트랙, 로컬트랙」 멘토기관을 다음과 같이 모집 공고합니다.☞ 창업기업 지원역량을 보유한 공공기관, 대학ㆍ연구기관, 민간기관(협ㆍ단체, 투자 전문기관 포함) 등 모든 유형의 기관※ 자세한 지원대상 공고문 참조☞&nbsp;지원예산 年 5.5억 ",
+    "org": "중소벤처기업부",
+    "target": "중소기업",
+    "how": "온라인 접수 (K-startup 누리집)",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128450",
+    "region": "전국",
+    "deadline": "2027-01-14",
+    "trend_score": 0,
+    "collected_date": "2026-12-18"
   },
   {
     "id": "PBLN_000000000128411",
