@@ -9,7 +9,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128098",
     "region": "전국",
     "deadline": "예산소진시",
-    "trend_score": 71.71,
+    "trend_score": 71.3,
     "collected_date": "2026-11-25"
   },
   {
@@ -22,7 +22,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120023",
     "region": "경남",
     "deadline": "예산소진시",
-    "trend_score": 71.71,
+    "trend_score": 71.3,
     "collected_date": "2026-11-05"
   },
   {
@@ -35,7 +35,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126517",
     "region": "경남",
     "deadline": "예산소진시",
-    "trend_score": 70.62,
+    "trend_score": 70.85,
     "collected_date": "2026-11-05"
   },
   {
@@ -48,7 +48,7 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128377",
     "region": "부산",
     "deadline": "2026-12-31",
-    "trend_score": 70.48,
+    "trend_score": 68.88,
     "collected_date": "2026-12-14"
   },
   {
