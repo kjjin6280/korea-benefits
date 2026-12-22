@@ -1,44 +1,5 @@
 [
   {
-    "id": "560000000144",
-    "name": "포천시 청년·신혼부부 공공임대주택 주거비 지원(월 임대료)(신규신청)",
-    "desc": "관내공공임대주택(송우파인빌, 행복주택)에 거주하는 청년·신혼부부에게 주거비 지원",
-    "org": "경기도 포천시",
-    "target": "○ 지원대상: 아래 2가지 조건 모두 충족하는 자\r\n    - 신청 공고일 기준 공공임대주택(포애뜰·신읍동 행복주택, 송우파인빌)에 거주하는 *청년·**신혼부부\r\n    - 신청 공고일 기준 해당 주택에 주민등록을 둔 자\r\n     * 청년: 19 ~ 39세 이하(1986. 1. 1.~2007. 12. 31. 출생) 미혼 청년\r\n    ** 신혼부부: 혼인기간 7년 이내(2019. 1. 1.이후 혼인신고) 또는 신청일 기준 3개월 이내 혼인 예정인 부부\r\n\r\n   ※ 단, 송우파인빌의 경우 2026년 1월 이전 입주자는 월 임대료로",
-    "how": "방문신청",
-    "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/560000000144",
-    "region": "경기",
-    "deadline": "상시",
-    "trend_score": 78.6,
-    "collected_date": "2026-12-21"
-  },
-  {
-    "id": "560000000145",
-    "name": "포천시 청년·신혼부부 공공임대주택 주거비 지원(월 임대료)(기 선정자 신청)",
-    "desc": "관내공공임대주택(송우파인빌, 행복주택)에 거주하는 청년·신혼부부에게 주거비 지원",
-    "org": "경기도 포천시",
-    "target": "○ 지원대상: 아래 2가지 조건 모두 충족하는 자\r\n    - 신청 공고일 기준 공공임대주택(포애뜰·신읍동 행복주택, 송우파인빌)에 거주하는 *청년·**신혼부부\r\n    - 신청 공고일 기준 해당 주택에 주민등록을 둔 자\r\n     * 청년: 19 ~ 39세 이하(1986. 1. 1.~2007. 12. 31. 출생) 미혼 청년\r\n    ** 신혼부부: 혼인기간 7년 이내(2019. 1. 1.이후 혼인신고) 또는 신청일 기준 3개월 이내 혼인 예정인 부부\r\n\r\n   ※ 단, 송우파인빌의 경우 2026년 1월 이전 입주자는 월 임대료로",
-    "how": "방문신청",
-    "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/560000000145",
-    "region": "경기",
-    "deadline": "상시",
-    "trend_score": 78.6,
-    "collected_date": "2026-12-21"
-  },
-  {
-    "id": "999000000026",
-    "name": "행복주택 공급",
-    "desc": "청년, 신혼부부 등 젊은 사회계층에게 저렴한 조건으로 직주근접의 공공임대주택 제공",
-    "org": "국토교통부",
-    "target": "○ 대학생, 청년, (예비)신혼부부, 한부모가족\r\n\r\n○ 고령자\r\n\r\n○ 주거급여수급자\r\n\r\n○ 산업단지 근로자",
-    "how": "기타 온라인신청||방문신청",
-    "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/999000000026",
-    "region": "전국",
-    "deadline": "상시",
-    "trend_score": 78.6,
-    "collected_date": "2026-12-21"
-  },
-  {
     "id": "161300000076",
     "name": "버팀목전세자금대출",
     "desc": "무주택 근로자 및 서민을 위해 임차보증금의 70% 내외, 저렴한 금리로 전세자금 대출 지원",
@@ -48,7 +9,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/161300000076",
     "region": "전국",
     "deadline": "상시",
-    "trend_score": 73.51,
+    "trend_score": 80.11,
     "collected_date": "2026-12-21"
   },
   {
@@ -61,7 +22,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/491000000280",
     "region": "광주",
     "deadline": "상시",
-    "trend_score": 73.51,
+    "trend_score": 80.11,
     "collected_date": "2026-12-21"
   },
   {
@@ -74,7 +35,46 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/629000000789",
     "region": "광주",
     "deadline": "상시",
-    "trend_score": 73.51,
+    "trend_score": 80.11,
+    "collected_date": "2026-12-21"
+  },
+  {
+    "id": "560000000144",
+    "name": "포천시 청년·신혼부부 공공임대주택 주거비 지원(월 임대료)(신규신청)",
+    "desc": "관내공공임대주택(송우파인빌, 행복주택)에 거주하는 청년·신혼부부에게 주거비 지원",
+    "org": "경기도 포천시",
+    "target": "○ 지원대상: 아래 2가지 조건 모두 충족하는 자\r\n    - 신청 공고일 기준 공공임대주택(포애뜰·신읍동 행복주택, 송우파인빌)에 거주하는 *청년·**신혼부부\r\n    - 신청 공고일 기준 해당 주택에 주민등록을 둔 자\r\n     * 청년: 19 ~ 39세 이하(1986. 1. 1.~2007. 12. 31. 출생) 미혼 청년\r\n    ** 신혼부부: 혼인기간 7년 이내(2019. 1. 1.이후 혼인신고) 또는 신청일 기준 3개월 이내 혼인 예정인 부부\r\n\r\n   ※ 단, 송우파인빌의 경우 2026년 1월 이전 입주자는 월 임대료로",
+    "how": "방문신청",
+    "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/560000000144",
+    "region": "경기",
+    "deadline": "상시",
+    "trend_score": 78.3,
+    "collected_date": "2026-12-21"
+  },
+  {
+    "id": "560000000145",
+    "name": "포천시 청년·신혼부부 공공임대주택 주거비 지원(월 임대료)(기 선정자 신청)",
+    "desc": "관내공공임대주택(송우파인빌, 행복주택)에 거주하는 청년·신혼부부에게 주거비 지원",
+    "org": "경기도 포천시",
+    "target": "○ 지원대상: 아래 2가지 조건 모두 충족하는 자\r\n    - 신청 공고일 기준 공공임대주택(포애뜰·신읍동 행복주택, 송우파인빌)에 거주하는 *청년·**신혼부부\r\n    - 신청 공고일 기준 해당 주택에 주민등록을 둔 자\r\n     * 청년: 19 ~ 39세 이하(1986. 1. 1.~2007. 12. 31. 출생) 미혼 청년\r\n    ** 신혼부부: 혼인기간 7년 이내(2019. 1. 1.이후 혼인신고) 또는 신청일 기준 3개월 이내 혼인 예정인 부부\r\n\r\n   ※ 단, 송우파인빌의 경우 2026년 1월 이전 입주자는 월 임대료로",
+    "how": "방문신청",
+    "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/560000000145",
+    "region": "경기",
+    "deadline": "상시",
+    "trend_score": 78.3,
+    "collected_date": "2026-12-21"
+  },
+  {
+    "id": "999000000026",
+    "name": "행복주택 공급",
+    "desc": "청년, 신혼부부 등 젊은 사회계층에게 저렴한 조건으로 직주근접의 공공임대주택 제공",
+    "org": "국토교통부",
+    "target": "○ 대학생, 청년, (예비)신혼부부, 한부모가족\r\n\r\n○ 고령자\r\n\r\n○ 주거급여수급자\r\n\r\n○ 산업단지 근로자",
+    "how": "기타 온라인신청||방문신청",
+    "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/999000000026",
+    "region": "전국",
+    "deadline": "상시",
+    "trend_score": 78.3,
     "collected_date": "2026-12-21"
   },
   {
@@ -87,7 +87,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/300000000123",
     "region": "서울",
     "deadline": "상시",
-    "trend_score": 23.77,
+    "trend_score": 23.27,
     "collected_date": "2026-12-21"
   },
   {
@@ -100,7 +100,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/305000000140",
     "region": "서울",
     "deadline": "상시",
-    "trend_score": 23.77,
+    "trend_score": 23.27,
     "collected_date": "2026-12-21"
   },
   {
@@ -113,7 +113,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/336000000096",
     "region": "전국",
     "deadline": "상시",
-    "trend_score": 23.77,
+    "trend_score": 23.27,
     "collected_date": "2026-12-21"
   },
   {
@@ -126,7 +126,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/464000000125",
     "region": "전북",
     "deadline": "상시",
-    "trend_score": 23.77,
+    "trend_score": 23.27,
     "collected_date": "2026-12-21"
   },
   {
@@ -139,7 +139,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/642000000678",
     "region": "강원",
     "deadline": "상시",
-    "trend_score": 23.77,
+    "trend_score": 23.27,
     "collected_date": "2026-12-21"
   },
   {
@@ -152,7 +152,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/161300000099",
     "region": "전국",
     "deadline": "상시",
-    "trend_score": 4.99,
+    "trend_score": 5.04,
     "collected_date": "2026-12-21"
   },
   {
@@ -165,7 +165,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/391000000144",
     "region": "경기",
     "deadline": "상시",
-    "trend_score": 4.99,
+    "trend_score": 5.04,
     "collected_date": "2026-12-21"
   },
   {
@@ -178,7 +178,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/406000000515",
     "region": "경기",
     "deadline": "상시",
-    "trend_score": 4.99,
+    "trend_score": 5.04,
     "collected_date": "2026-12-21"
   },
   {
@@ -191,7 +191,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/443000000661",
     "region": "충북",
     "deadline": "상시",
-    "trend_score": 4.99,
+    "trend_score": 5.04,
     "collected_date": "2026-12-21"
   },
   {
@@ -204,7 +204,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/492000000110",
     "region": "광주",
     "deadline": "상시",
-    "trend_score": 4.99,
+    "trend_score": 5.04,
     "collected_date": "2026-12-21"
   },
   {
@@ -217,7 +217,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/494000000130",
     "region": "광주",
     "deadline": "상시",
-    "trend_score": 4.99,
+    "trend_score": 5.04,
     "collected_date": "2026-12-21"
   },
   {
@@ -230,7 +230,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/568000000347",
     "region": "충남",
     "deadline": "상시",
-    "trend_score": 4.99,
+    "trend_score": 5.04,
     "collected_date": "2026-12-21"
   },
   {
@@ -238,12 +238,12 @@
     "name": "청년월세 지원사업 변경신청(세종시 거주)",
     "desc": "부모와 별도거주하는 무주택 청년의 월세 최대 20만원 최대 24회 지원",
     "org": "세종특별자치시",
-    "target": "기존 청년월세지원 대상자 중 변경신청을 원하는 청년(19~34세)\r\n* 기존 대상자만 신청 가능합니다. 해당되지 않는 경우 신청을 삼가주시기 바랍니다.\r\n(신규신청은 복지로 홈페이지에서 가능, 26. 3. 30~5.29.까지)",
+    "target": "기존 청년월세지원 대상자 중 변경신청을 원하는 청년(19~34세)\r\n* 기존 대상자만 신청 가능합니다. 해당되지 않는 경우 신청을 삼가주시기 바랍니다.\r\n(신규신청은 복지로 홈페이지에서 가능, 27년 모집기간 미정)",
     "how": "정부24온라인신청||직접입력",
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/569000000393",
     "region": "세종",
     "deadline": "상시",
-    "trend_score": 4.99,
+    "trend_score": 5.04,
     "collected_date": "2026-12-21"
   },
   {
@@ -256,7 +256,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/569000000412",
     "region": "세종",
     "deadline": "상시",
-    "trend_score": 4.99,
+    "trend_score": 5.04,
     "collected_date": "2026-12-21"
   },
   {
@@ -269,7 +269,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/611000000127",
     "region": "서울",
     "deadline": "상시",
-    "trend_score": 4.99,
+    "trend_score": 5.04,
     "collected_date": "2026-12-21"
   },
   {
@@ -282,7 +282,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/628000000155",
     "region": "인천",
     "deadline": "상시",
-    "trend_score": 4.99,
+    "trend_score": 5.04,
     "collected_date": "2026-12-21"
   },
   {
@@ -295,7 +295,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/648000001055",
     "region": "경남",
     "deadline": "상시",
-    "trend_score": 4.99,
+    "trend_score": 5.04,
     "collected_date": "2026-12-21"
   },
   {
@@ -308,7 +308,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/650000001119",
     "region": "제주",
     "deadline": "상시",
-    "trend_score": 4.99,
+    "trend_score": 5.04,
     "collected_date": "2026-12-21"
   },
   {
@@ -321,7 +321,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/161300000101",
     "region": "전국",
     "deadline": "상시",
-    "trend_score": 3.81,
+    "trend_score": 3.78,
     "collected_date": "2026-12-21"
   },
   {
@@ -334,7 +334,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/425100000009",
     "region": "강원",
     "deadline": "상시",
-    "trend_score": 3.81,
+    "trend_score": 3.78,
     "collected_date": "2026-12-21"
   },
   {
@@ -347,7 +347,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/451000000242",
     "region": "충남",
     "deadline": "상시",
-    "trend_score": 3.81,
+    "trend_score": 3.78,
     "collected_date": "2026-12-21"
   },
   {
@@ -360,7 +360,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/560000000143",
     "region": "경기",
     "deadline": "상시",
-    "trend_score": 3.81,
+    "trend_score": 3.78,
     "collected_date": "2026-12-21"
   },
   {
@@ -373,7 +373,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/626000000626",
     "region": "부산",
     "deadline": "상시",
-    "trend_score": 3.81,
+    "trend_score": 3.78,
     "collected_date": "2026-12-21"
   },
   {
@@ -386,7 +386,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/630000000661",
     "region": "대전",
     "deadline": "상시",
-    "trend_score": 3.81,
+    "trend_score": 3.78,
     "collected_date": "2026-12-21"
   },
   {
@@ -399,7 +399,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/O00001400002",
     "region": "전국",
     "deadline": "상시",
-    "trend_score": 3.81,
+    "trend_score": 3.78,
     "collected_date": "2026-12-21"
   },
   {
@@ -412,7 +412,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/O00026200001",
     "region": "인천",
     "deadline": "상시",
-    "trend_score": 3.81,
+    "trend_score": 3.78,
     "collected_date": "2026-12-21"
   },
   {
@@ -425,7 +425,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/O00026200006",
     "region": "인천",
     "deadline": "상시",
-    "trend_score": 3.81,
+    "trend_score": 3.78,
     "collected_date": "2026-12-21"
   },
   {
@@ -438,7 +438,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/O00026200008",
     "region": "인천",
     "deadline": "상시",
-    "trend_score": 3.81,
+    "trend_score": 3.78,
     "collected_date": "2026-12-21"
   },
   {
@@ -451,7 +451,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/O00027400004",
     "region": "전남",
     "deadline": "상시",
-    "trend_score": 3.81,
+    "trend_score": 3.78,
     "collected_date": "2026-12-21"
   },
   {

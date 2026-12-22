@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-21 09:47:08",
+  "updated_at": "2026-12-22 11:55:13",
   "timezone": "KST",
   "subsidies_count": 967,
-  "business_count": 145,
+  "business_count": 144,
   "housing_count": 170,
-  "medical_count": 526,
-  "finance_count": 393,
+  "medical_count": 525,
+  "finance_count": 392,
   "new_today": {
-    "subsidies": 967,
-    "business": 0,
-    "housing": 170,
-    "medical": 526,
-    "finance": 229
+    "subsidies": 0,
+    "business": 2,
+    "housing": 0,
+    "medical": 0,
+    "finance": 0
   },
   "trend_keywords_count": 49,
   "region_stats": {
     "전국": 230,
-    "서울": 204,
+    "서울": 205,
     "부산": 84,
     "대구": 60,
     "인천": 97,
@@ -26,12 +26,12 @@
     "세종": 20,
     "경기": 293,
     "강원": 117,
-    "충북": 119,
+    "충북": 117,
     "충남": 154,
     "전북": 116,
     "전남": 8,
-    "경북": 119,
+    "경북": 118,
     "경남": 163,
-    "제주": 54
+    "제주": 53
   }
 }
