@@ -9,7 +9,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/560000000144",
     "region": "경기",
     "deadline": "상시",
-    "trend_score": 67.43,
+    "trend_score": 68.63,
     "collected_date": "2026-12-21"
   },
   {
@@ -22,7 +22,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/560000000145",
     "region": "경기",
     "deadline": "상시",
-    "trend_score": 67.43,
+    "trend_score": 68.63,
     "collected_date": "2026-12-21"
   },
   {
@@ -35,7 +35,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/999000000026",
     "region": "전국",
     "deadline": "상시",
-    "trend_score": 67.43,
+    "trend_score": 68.63,
     "collected_date": "2026-12-21"
   },
   {
@@ -48,7 +48,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/161300000076",
     "region": "전국",
     "deadline": "상시",
-    "trend_score": 63.74,
+    "trend_score": 65.07,
     "collected_date": "2026-12-21"
   },
   {
@@ -61,7 +61,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/491000000280",
     "region": "광주",
     "deadline": "상시",
-    "trend_score": 63.74,
+    "trend_score": 65.07,
     "collected_date": "2026-12-21"
   },
   {
@@ -74,72 +74,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/629000000789",
     "region": "광주",
     "deadline": "상시",
-    "trend_score": 63.74,
-    "collected_date": "2026-12-21"
-  },
-  {
-    "id": "300000000123",
-    "name": "저소득가구 명절 위문금 지원(기초주거급여,기초교육급여, 차상위 및 법정 한부모가정)",
-    "desc": "저소득 주민 명절 위문금 지원",
-    "org": "서울특별시 종로구",
-    "target": "○ 한부모, 기초주거. 교육급여 수급자 및 차상위계층",
-    "how": "신청불필요",
-    "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/300000000123",
-    "region": "서울",
-    "deadline": "상시",
-    "trend_score": 13.31,
-    "collected_date": "2026-12-21"
-  },
-  {
-    "id": "305000000140",
-    "name": "저소득층 주거급여 지원",
-    "desc": "저소득층 주거급여(임차, 수선유지) 지원",
-    "org": "서울특별시 동대문구",
-    "target": "소득인정액이 기준중위소득 47% 이하인 가구",
-    "how": "기타 온라인신청||방문신청",
-    "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/305000000140",
-    "region": "서울",
-    "deadline": "상시",
-    "trend_score": 13.31,
-    "collected_date": "2026-12-21"
-  },
-  {
-    "id": "336000000096",
-    "name": "주거급여 (맞춤형 급여)",
-    "desc": "저소득층 대상으로 주거형태, 소득, 주거비 부담수준을 고려하여 임차료 지원",
-    "org": "국토교통부",
-    "target": "소득인정액이 기준 중위소득 48% 이내의 가구\r\n\r\n※ 지원형태: 서비스(임차급여, 수선유지급여)",
-    "how": "기타 온라인신청||방문신청",
-    "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/336000000096",
-    "region": "전국",
-    "deadline": "상시",
-    "trend_score": 13.31,
-    "collected_date": "2026-12-21"
-  },
-  {
-    "id": "464000000125",
-    "name": "주택바우처(전주형 주거급여)",
-    "desc": "월세 주택 임차가구에 기준임대료의 70% 정도 지원",
-    "org": "전북특별자치도 전주시",
-    "target": "○ 정부 주거급여 지원에서 제외된 전주시 거주 기준중위소득 60%이하 민간 월세 주택 임차 가구\r\n - 국민기초생활보장(생계·의료·주거급여)수급자, 긴급복지(주거비) 지원자, 공공임대주택(국민임대, 영구임대, 매입임대, 전세임대 등) 거주 가구, 사회주택 등 공공지원주택 입주자 지원제외",
-    "how": "방문신청",
-    "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/464000000125",
-    "region": "전북",
-    "deadline": "상시",
-    "trend_score": 13.31,
-    "collected_date": "2026-12-21"
-  },
-  {
-    "id": "642000000678",
-    "name": "강원형 수선유지 주거급여 지원",
-    "desc": "차상위계층에 도배·장판교체, 지붕·화장실 개선 등 수선유지 지원",
-    "org": "강원특별자치도",
-    "target": "○ 기준 중위소득 50%이하 차상위계층 중 고령자, 장애인, 소년·소녀가정, 다자녀 가정, 한부모가족 등",
-    "how": "방문신청",
-    "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/642000000678",
-    "region": "강원",
-    "deadline": "상시",
-    "trend_score": 13.31,
+    "trend_score": 65.07,
     "collected_date": "2026-12-21"
   },
   {
@@ -152,7 +87,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/161300000101",
     "region": "전국",
     "deadline": "상시",
-    "trend_score": 13.05,
+    "trend_score": 14.3,
     "collected_date": "2026-12-21"
   },
   {
@@ -165,7 +100,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/425100000009",
     "region": "강원",
     "deadline": "상시",
-    "trend_score": 13.05,
+    "trend_score": 14.3,
     "collected_date": "2026-12-21"
   },
   {
@@ -178,7 +113,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/451000000242",
     "region": "충남",
     "deadline": "상시",
-    "trend_score": 13.05,
+    "trend_score": 14.3,
     "collected_date": "2026-12-21"
   },
   {
@@ -191,7 +126,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/560000000143",
     "region": "경기",
     "deadline": "상시",
-    "trend_score": 13.05,
+    "trend_score": 14.3,
     "collected_date": "2026-12-21"
   },
   {
@@ -204,7 +139,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/626000000626",
     "region": "부산",
     "deadline": "상시",
-    "trend_score": 13.05,
+    "trend_score": 14.3,
     "collected_date": "2026-12-21"
   },
   {
@@ -217,7 +152,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/630000000661",
     "region": "대전",
     "deadline": "상시",
-    "trend_score": 13.05,
+    "trend_score": 14.3,
     "collected_date": "2026-12-21"
   },
   {
@@ -230,7 +165,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/O00001400002",
     "region": "전국",
     "deadline": "상시",
-    "trend_score": 13.05,
+    "trend_score": 14.3,
     "collected_date": "2026-12-21"
   },
   {
@@ -243,7 +178,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/O00026200001",
     "region": "인천",
     "deadline": "상시",
-    "trend_score": 13.05,
+    "trend_score": 14.3,
     "collected_date": "2026-12-21"
   },
   {
@@ -256,7 +191,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/O00026200006",
     "region": "인천",
     "deadline": "상시",
-    "trend_score": 13.05,
+    "trend_score": 14.3,
     "collected_date": "2026-12-21"
   },
   {
@@ -269,7 +204,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/O00026200008",
     "region": "인천",
     "deadline": "상시",
-    "trend_score": 13.05,
+    "trend_score": 14.3,
     "collected_date": "2026-12-21"
   },
   {
@@ -282,7 +217,72 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/O00027400004",
     "region": "전남",
     "deadline": "상시",
-    "trend_score": 13.05,
+    "trend_score": 14.3,
+    "collected_date": "2026-12-21"
+  },
+  {
+    "id": "300000000123",
+    "name": "저소득가구 명절 위문금 지원(기초주거급여,기초교육급여, 차상위 및 법정 한부모가정)",
+    "desc": "저소득 주민 명절 위문금 지원",
+    "org": "서울특별시 종로구",
+    "target": "○ 한부모, 기초주거. 교육급여 수급자 및 차상위계층",
+    "how": "신청불필요",
+    "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/300000000123",
+    "region": "서울",
+    "deadline": "상시",
+    "trend_score": 14.25,
+    "collected_date": "2026-12-21"
+  },
+  {
+    "id": "305000000140",
+    "name": "저소득층 주거급여 지원",
+    "desc": "저소득층 주거급여(임차, 수선유지) 지원",
+    "org": "서울특별시 동대문구",
+    "target": "소득인정액이 기준중위소득 47% 이하인 가구",
+    "how": "기타 온라인신청||방문신청",
+    "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/305000000140",
+    "region": "서울",
+    "deadline": "상시",
+    "trend_score": 14.25,
+    "collected_date": "2026-12-21"
+  },
+  {
+    "id": "336000000096",
+    "name": "주거급여 (맞춤형 급여)",
+    "desc": "저소득층 대상으로 주거형태, 소득, 주거비 부담수준을 고려하여 임차료 지원",
+    "org": "국토교통부",
+    "target": "소득인정액이 기준 중위소득 48% 이내의 가구\r\n\r\n※ 지원형태: 서비스(임차급여, 수선유지급여)",
+    "how": "기타 온라인신청||방문신청",
+    "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/336000000096",
+    "region": "전국",
+    "deadline": "상시",
+    "trend_score": 14.25,
+    "collected_date": "2026-12-21"
+  },
+  {
+    "id": "464000000125",
+    "name": "주택바우처(전주형 주거급여)",
+    "desc": "월세 주택 임차가구에 기준임대료의 70% 정도 지원",
+    "org": "전북특별자치도 전주시",
+    "target": "○ 정부 주거급여 지원에서 제외된 전주시 거주 기준중위소득 60%이하 민간 월세 주택 임차 가구\r\n - 국민기초생활보장(생계·의료·주거급여)수급자, 긴급복지(주거비) 지원자, 공공임대주택(국민임대, 영구임대, 매입임대, 전세임대 등) 거주 가구, 사회주택 등 공공지원주택 입주자 지원제외",
+    "how": "방문신청",
+    "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/464000000125",
+    "region": "전북",
+    "deadline": "상시",
+    "trend_score": 14.25,
+    "collected_date": "2026-12-21"
+  },
+  {
+    "id": "642000000678",
+    "name": "강원형 수선유지 주거급여 지원",
+    "desc": "차상위계층에 도배·장판교체, 지붕·화장실 개선 등 수선유지 지원",
+    "org": "강원특별자치도",
+    "target": "○ 기준 중위소득 50%이하 차상위계층 중 고령자, 장애인, 소년·소녀가정, 다자녀 가정, 한부모가족 등",
+    "how": "방문신청",
+    "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/642000000678",
+    "region": "강원",
+    "deadline": "상시",
+    "trend_score": 14.25,
     "collected_date": "2026-12-21"
   },
   {
@@ -295,7 +295,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/161300000099",
     "region": "전국",
     "deadline": "상시",
-    "trend_score": 4.26,
+    "trend_score": 4.4,
     "collected_date": "2026-12-21"
   },
   {
@@ -308,7 +308,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/391000000144",
     "region": "경기",
     "deadline": "상시",
-    "trend_score": 4.26,
+    "trend_score": 4.4,
     "collected_date": "2026-12-21"
   },
   {
@@ -321,7 +321,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/406000000515",
     "region": "경기",
     "deadline": "상시",
-    "trend_score": 4.26,
+    "trend_score": 4.4,
     "collected_date": "2026-12-21"
   },
   {
@@ -334,7 +334,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/443000000661",
     "region": "충북",
     "deadline": "상시",
-    "trend_score": 4.26,
+    "trend_score": 4.4,
     "collected_date": "2026-12-21"
   },
   {
@@ -347,7 +347,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/492000000110",
     "region": "광주",
     "deadline": "상시",
-    "trend_score": 4.26,
+    "trend_score": 4.4,
     "collected_date": "2026-12-21"
   },
   {
@@ -360,7 +360,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/494000000130",
     "region": "광주",
     "deadline": "상시",
-    "trend_score": 4.26,
+    "trend_score": 4.4,
     "collected_date": "2026-12-21"
   },
   {
@@ -373,7 +373,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/568000000347",
     "region": "충남",
     "deadline": "상시",
-    "trend_score": 4.26,
+    "trend_score": 4.4,
     "collected_date": "2026-12-21"
   },
   {
@@ -386,7 +386,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/569000000393",
     "region": "세종",
     "deadline": "상시",
-    "trend_score": 4.26,
+    "trend_score": 4.4,
     "collected_date": "2026-12-21"
   },
   {
@@ -399,7 +399,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/569000000412",
     "region": "세종",
     "deadline": "상시",
-    "trend_score": 4.26,
+    "trend_score": 4.4,
     "collected_date": "2026-12-21"
   },
   {
@@ -412,7 +412,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/611000000127",
     "region": "서울",
     "deadline": "상시",
-    "trend_score": 4.26,
+    "trend_score": 4.4,
     "collected_date": "2026-12-21"
   },
   {
@@ -425,7 +425,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/628000000155",
     "region": "인천",
     "deadline": "상시",
-    "trend_score": 4.26,
+    "trend_score": 4.4,
     "collected_date": "2026-12-21"
   },
   {
@@ -438,7 +438,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/648000001055",
     "region": "경남",
     "deadline": "상시",
-    "trend_score": 4.26,
+    "trend_score": 4.4,
     "collected_date": "2026-12-21"
   },
   {
@@ -451,7 +451,7 @@
     "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/650000001119",
     "region": "제주",
     "deadline": "상시",
-    "trend_score": 4.26,
+    "trend_score": 4.4,
     "collected_date": "2026-12-21"
   },
   {
@@ -1181,6 +1181,19 @@
     "deadline": "상시",
     "trend_score": 0,
     "collected_date": "2026-12-21"
+  },
+  {
+    "id": "469000000125",
+    "name": "신혼부부 및 청년 주택자금 대출이자 지원",
+    "desc": "관내 거주 청년 및 신혼부부 주택자금 대출이자 지원(최대300만원/최장10년)",
+    "org": "전북특별자치도 정읍시",
+    "target": "○ 관내 거주중인 신혼부부 및 청년\r\n - 공통조건 : 관내 6개월이상 연속해서 거주중인 자, 1주택 소유자(매입 및 신축일 경우) 또는 무주택자(전세일 경우)\r\n - 자격조건 : 청년(18세이상 45세미만), 신혼부부(혼인 10년이내)\r\n - 소득조건 : 청년(연소득 6천만원 이하), 신혼부부(부부합산 연소득 1억원 이하)",
+    "how": "방문신청",
+    "url": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/469000000125",
+    "region": "전북",
+    "deadline": "상시",
+    "trend_score": 0,
+    "collected_date": "2027-01-02"
   },
   {
     "id": "470000000103",
